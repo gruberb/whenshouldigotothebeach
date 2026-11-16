@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-09T20:08:26.507Z",
+ "fetchedAt": "2026-11-16T19:54:57.555Z",
  "source": "OpenStreetMap via Overpass API (ODbL); road distances via Valhalla, ferries avoided",
  "beaches": {
   "queensland": [
@@ -793,8 +793,8 @@
     "distanceKm": 19.1
    },
    {
-    "name": "The Farmer‘s Pantry",
-    "kind": "restaurant",
+    "name": "New Orleans Pizza",
+    "kind": "takeout",
     "distanceKm": 19.7
    }
   ],
@@ -805,9 +805,9 @@
     "distanceKm": 5.8
    },
    {
-    "name": "The Island Nest",
+    "name": "Scratch Eats Market",
     "kind": "restaurant",
-    "distanceKm": 6.1
+    "distanceKm": 5.8
    }
   ]
  }
