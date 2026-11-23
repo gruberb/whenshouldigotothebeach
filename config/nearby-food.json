@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-16T19:54:57.555Z",
+ "fetchedAt": "2026-11-23T09:42:19.040Z",
  "source": "OpenStreetMap via Overpass API (ODbL); road distances via Valhalla, ferries avoided",
  "beaches": {
   "queensland": [
@@ -768,6 +768,11 @@
    }
   ],
   "miragut": [
+   {
+    "name": "Mullins Pit Stop",
+    "kind": "store",
+    "distanceKm": 8.2
+   },
    {
     "name": "Mira River Market",
     "kind": "store",
